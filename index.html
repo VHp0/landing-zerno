@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Зерно & Пар — кофейня в Минске</title>
+    <meta
+      name="description"
+      content="Зерно & Пар — specialty-кофейня в центре Минска. Свежая обжарка, тихие утра и столики под заявку."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <a class="logo" href="#top">Зерно &amp; Пар</a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#menu">Меню</a>
+        <a href="#about">О нас</a>
+        <a href="#booking">Бронь</a>
+      </nav>
+      <a class="header-cta" href="#booking">Забронировать</a>
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        aria-label="Открыть меню"
+      >
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#menu">Меню</a>
+      <a href="#about">О нас</a>
+      <a href="#booking">Бронь</a>
+    </div>
+
+    <main>
+      <section class="hero" aria-label="Главный экран">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="brand-mark">Зерно &amp; Пар</p>
+          <h1>Кофейня для тихих утр в Минске</h1>
+          <p class="hero-lead">
+            Specialty-зерно, аккуратная подача и столики у окна — без спешки и
+            очередей «на вынос любой ценой».
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#booking">Забронировать столик</a>
+            <a class="btn btn-ghost" href="#menu">Смотреть меню</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section benefits" id="benefits" aria-labelledby="benefits-title">
+        <div class="section-inner">
+          <p class="eyebrow">Почему сюда</p>
+          <h2 id="benefits-title">Три причины зайти</h2>
+          <ul class="benefit-list">
+            <li>
+              <h3>Свежая обжарка</h3>
+              <p>Партии под неделю: эспрессо и фильтр без «вчерашнего» зерна.</p>
+            </li>
+            <li>
+              <h3>Тихий зал</h3>
+              <p>Место для ноутбука или разговора — без громкой музыки.</p>
+            </li>
+            <li>
+              <h3>Бронь за минуту</h3>
+              <p>Оставьте заявку — подтвердим слот в мессенджере в тот же день.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section menu" id="menu" aria-labelledby="menu-title">
+        <div class="section-inner">
+          <p class="eyebrow">Меню</p>
+          <h2 id="menu-title">Шесть позиций на старте</h2>
+          <ul class="menu-list">
+            <li>
+              <div>
+                <h3>Эспрессо</h3>
+                <p>Плотный шот, шоколад и сухая вишня</p>
+              </div>
+              <span>4 BYN</span>
+            </li>
+            <li>
+              <div>
+                <h3>Капучино</h3>
+                <p>Молочная пена, ореховый послевкус</p>
+              </div>
+              <span>8 BYN</span>
+            </li>
+            <li>
+              <div>
+                <h3>Фильтр V60</h3>
+                <p>Сезонный лот, чистая кислотность</p>
+              </div>
+              <span>9 BYN</span>
+            </li>
+            <li>
+              <div>
+                <h3>Флэт уайт</h3>
+                <p>Двойной ристретто и бархатное молоко</p>
+              </div>
+              <span>9 BYN</span>
+            </li>
+            <li>
+              <div>
+                <h3>Матча латте</h3>
+                <p>Японский чай, мягкая сладость</p>
+              </div>
+              <span>11 BYN</span>
+            </li>
+            <li>
+              <div>
+                <h3>Круассан с миндалём</h3>
+                <p>Слойка дня из соседней пекарни</p>
+              </div>
+              <span>7 BYN</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div class="section-inner about-grid">
+          <div>
+            <p class="eyebrow">О нас</p>
+            <h2 id="about-title">Небольшая кофейня у Немиги</h2>
+            <p>
+              «Зерно &amp; Пар» — выдуманная specialty-точка в Минске для демо
+              портфолио. Концепт простой: один зал, понятное меню и спокойный
+              сервис без лишнего шума.
+            </p>
+            <p>
+              Мы обжариваем небольшими партиями, держим стабильные рецепты и
+              оставляем место для людей — не только для стаканов навынос.
+            </p>
+          </div>
+          <aside class="about-aside" aria-label="Адрес и часы">
+            <p><strong>Адрес</strong><br />ул. Немига, 5, Минск</p>
+            <p><strong>Часы</strong><br />ежедневно 08:00–21:00</p>
+            <p><strong>Связь</strong><br />@ZernoParDemo</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section booking" id="booking" aria-labelledby="booking-title">
+        <div class="section-inner booking-grid">
+          <div>
+            <p class="eyebrow">Заявка</p>
+            <h2 id="booking-title">Забронировать столик</h2>
+            <p>
+              Напишите имя и телефон — ответим и подтвердим время. Обычно в
+              течение дня.
+            </p>
+          </div>
+          <form class="booking-form" id="booking-form" novalidate>
+            <label>
+              Имя
+              <input
+                type="text"
+                name="name"
+                autocomplete="name"
+                placeholder="Анна"
+                required
+              />
+            </label>
+            <label>
+              Телефон
+              <input
+                type="tel"
+                name="phone"
+                autocomplete="tel"
+                placeholder="+375 (29) 000-00-00"
+                required
+              />
+            </label>
+            <label>
+              Комментарий
+              <textarea
+                name="comment"
+                rows="4"
+                placeholder="Дата, время, сколько гостей"
+              ></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Отправить заявку</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-inner footer-inner">
+        <a class="logo" href="#top">Зерно &amp; Пар</a>
+        <p>Демо-лендинг для портфолио · Минск</p>
+        <p>
+          <a href="https://github.com/VHp0/landing-zerno" rel="noopener noreferrer"
+            >Репозиторий</a
+          >
+          ·
+          <a href="https://t.me/VladislavHaiduk" rel="noopener noreferrer"
+            >Telegram</a
+          >
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
