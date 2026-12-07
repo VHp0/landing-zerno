@@ -2,6 +2,8 @@
 
 Демо-лендинг specialty-кофейни в Минске для портфолио.
 
+**Live:** https://vhp0.github.io/landing-zerno/
+
 ## Стек
 
 - HTML
@@ -21,18 +23,11 @@
 
 ## Локальный просмотр
 
-Откройте `index.html` в браузере или поднимите простой сервер:
+Откройте `index.html` в браузере или:
 
 ```bash
 npx --yes serve .
 ```
-
-## Деплой (GitHub Pages)
-
-1. Создайте публичный репозиторий `landing-zerno` на GitHub.
-2. Запушьте файлы в `main`.
-3. Settings → Pages → Source: **Deploy from a branch** → Branch: `main` / `/ (root)`.
-4. Живая ссылка будет вида: `https://vhp0.github.io/landing-zerno/`
 
 ## Автор
 
